@@ -9,4 +9,4 @@ Kho lưu trữ và tổng hợp báo cáo tìm hiểu kiến thức hằng ngày
 
 | Ngày | Chủ đề | Báo cáo |
 | --- | --- | --- |
-| 23/12/2026 | 6D Pose Estimation | [2026-12-23_6D_Pose_Estimation.md](reports/2026-12-23_6D_Pose_Estimation.md) |
+| 23/12/2026 | 6D Pose Estimation | [Markdown](reports/2026-12-23_6D_Pose_Estimation.md) · [PDF](reports/2026-12-23_6D_Pose_Estimation.pdf) |
